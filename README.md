@@ -1,6 +1,6 @@
 # Football Content Creation
 
-From 2015 to 2018, I ran an indepedent YouTube channel where I created football compilation videos by combining highlights, music, and visual effects. The videos were edited using Adobe Premiere Pro.
+From 2015 to 2017, I ran an indepedent YouTube channel where I created football compilation videos by combining highlights, music, and visual effects. The videos were edited using Adobe Premiere Pro.
 
 ## Channel Results
 
